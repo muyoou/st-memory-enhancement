@@ -19,7 +19,7 @@ import { initExternalDataAdapter } from './external-data-adapter.js';
 
 console.log("______________________记忆插件：开始加载______________________")
 
-const VERSION = '2.2.19'
+const VERSION = '2.2.20'
 
 const editErrorInfo = {
     forgotCommentTag: false,
